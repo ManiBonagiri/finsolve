@@ -1,0 +1,171 @@
+FINSOLVE TECHNOLOGIES — OPERATIONAL GUIDELINES & RUNBOOKS
+Version 1.8 | Owner: Deepak Rao (DevOps Engineer) | Updated: March 2024
+
+═══════════════════════════════════════════════════════════
+1. INFRASTRUCTURE OVERVIEW
+═══════════════════════════════════════════════════════════
+
+Production Environment (AWS ap-south-1):
+
+  Compute:
+    EKS Cluster         : 3 node groups (t3.large × 4, c5.xlarge × 2, r5.large × 2)
+    Auto-scaling        : Min 4 nodes, Max 20 nodes
+    Current avg load    : 38% CPU, 52% memory
+
+  Database:
+    PostgreSQL RDS      : db.r6g.xlarge, Multi-AZ, 500GB SSD
+    Read Replica        : 1 replica for reporting queries
+    Backup              : Daily automated, 30-day retention
+    Avg query time      : 12ms
+
+  Cache:
+    Redis ElastiCache   : cache.r6g.large, cluster mode
+    Hit rate            : 87% (target: >85%) ✅
+    TTL strategy        : Session 1hr, API cache 5min, Reports 30min
+
+  Storage:
+    S3 buckets          : finsolve-prod-docs, finsolve-prod-backups
+    Total storage used  : 2.4 TB
+    Monthly S3 cost     : ~INR 4,200
+
+  CDN:
+    CloudFront          : 18 edge locations active
+    Cache hit rate      : 92%
+    Avg latency         : 38ms (India), 120ms (global)
+
+═══════════════════════════════════════════════════════════
+2. MONITORING & ALERTING
+═══════════════════════════════════════════════════════════
+
+Dashboards (Grafana):
+  - Production Overview     : CPU, memory, request rate, error rate
+  - API Performance         : P50/P95/P99 latency per endpoint
+  - Database Health         : Query time, connections, slow queries
+  - Business Metrics        : Active users, signups, transactions/min
+
+Key Metrics & Thresholds:
+
+  Metric                  Warning         Critical        Current
+  ─────────────────────────────────────────────────────────────────
+  API Error Rate          > 0.5%          > 1%            0.12% ✅
+  P95 Response Time       > 300ms         > 500ms         185ms ✅
+  CPU Utilisation         > 70%           > 85%           38%   ✅
+  Memory Utilisation      > 75%           > 90%           52%   ✅
+  DB Connections          > 80%           > 95%           45%   ✅
+  Redis Memory            > 70%           > 85%           61%   ✅
+  Disk Usage              > 75%           > 90%           48%   ✅
+
+Alert Channels:
+  - PagerDuty   → SEV-1 and SEV-2 incidents (on-call engineer)
+  - Slack       → #engineering-alerts (all alerts)
+  - Email       → engineering@finsolve.com (daily digest)
+
+═══════════════════════════════════════════════════════════
+3. DEPLOYMENT RUNBOOK
+═══════════════════════════════════════════════════════════
+
+Pre-Deployment Checklist:
+  ☐ All CI checks green
+  ☐ QA sign-off on staging
+  ☐ DB migrations tested on staging
+  ☐ Rollback plan documented
+  ☐ Comms sent to #engineering-deploys Slack channel
+  ☐ Deploy during low-traffic window (Tues–Thurs, 2–4 AM IST preferred)
+
+Deployment Steps (Blue-Green):
+  1. Deploy new version to Green environment
+  2. Run smoke tests on Green
+  3. If smoke tests pass → shift 10% traffic to Green
+  4. Monitor for 10 minutes
+  5. If healthy → shift 100% traffic to Green
+  6. Decommission Blue after 30 minutes (keep for rollback)
+
+Rollback Procedure:
+  1. Identify issue via Grafana/Sentry
+  2. Immediately shift traffic back to Blue environment
+  3. Create SEV-1 incident in PagerDuty
+  4. Notify #engineering-alerts on Slack
+  5. Investigate root cause
+  6. Fix, test, re-deploy
+
+Database Migration Guidelines:
+  - Never drop columns — use deprecation cycle (mark deprecated, remove after 2 sprints)
+  - Always use backward-compatible migrations
+  - Test migrations on staging with production data snapshot
+  - Run Alembic migrations before app deployment
+  - Keep migration files in version control
+
+═══════════════════════════════════════════════════════════
+4. SECURITY OPERATIONS
+═══════════════════════════════════════════════════════════
+
+Secrets Management:
+  - AWS Secrets Manager for all production secrets
+  - Never commit secrets to Git (enforced by pre-commit hooks + GitGuardian)
+  - Rotate secrets quarterly (mandatory)
+  - Access to production secrets: Lead engineers only
+
+SSL/TLS:
+  - All certs via AWS Certificate Manager (auto-renewal)
+  - TLS 1.3 minimum (1.0 and 1.1 disabled)
+  - HSTS enabled with 1-year max-age
+
+Vulnerability Management:
+  - Dependency scan: Weekly (Dependabot + Snyk)
+  - Container scan: Every build (Trivy)
+  - VAPT: Quarterly by external vendor
+  - Bug bounty: Responsible disclosure via security@finsolve.com
+
+Access Control:
+  - Production access: Lead engineers + Deepak Rao (DevOps) only
+  - No direct database access in production (use bastion host)
+  - All production actions logged in audit trail
+  - Access review: Quarterly
+
+═══════════════════════════════════════════════════════════
+5. BACKUP & DISASTER RECOVERY
+═══════════════════════════════════════════════════════════
+
+Backup Schedule:
+  PostgreSQL   : Automated daily snapshots (30-day retention) + WAL archiving
+  Redis        : RDB snapshots every 6 hours
+  S3 Documents : Versioning enabled + cross-region replication (ap-southeast-1)
+  Code         : GitHub (primary) + AWS CodeCommit (mirror)
+
+RPO & RTO Targets:
+  RPO (Recovery Point Objective) : 1 hour
+  RTO (Recovery Time Objective)  : 4 hours
+  FY2024 DR Drill Result         : RTO achieved in 2.5 hours ✅
+
+DR Procedure:
+  1. Declare DR event (Peter Pandey approval required)
+  2. Spin up DR environment in ap-southeast-1 (Singapore)
+  3. Restore PostgreSQL from latest snapshot
+  4. Update DNS (Route53) to point to DR environment
+  5. Validate data integrity
+  6. Notify customers via status page (status.finsolve.com)
+
+═══════════════════════════════════════════════════════════
+6. ON-CALL ENGINEER RESPONSIBILITIES
+═══════════════════════════════════════════════════════════
+
+Daily Checks (9 AM):
+  ☐ Review Grafana overnight alerts
+  ☐ Check error rate on Sentry
+  ☐ Verify all cron jobs completed successfully
+  ☐ Check DB replication lag (must be < 30 seconds)
+  ☐ Review PagerDuty for any open incidents
+
+Weekly Checks (Monday):
+  ☐ Review weekly uptime report
+  ☐ Check Dependabot PRs (merge low-risk updates)
+  ☐ Review disk usage trends
+  ☐ Verify backup completion for all systems
+  ☐ Update incident tracker
+
+Current On-Call Schedule (Q1 2024):
+  Week 1–2   : Rohit Singh
+  Week 3–4   : Deepak Rao
+  Week 5–6   : Ravi Kumar
+  Week 7–8   : Pooja Menon
+  Escalation : Peter Pandey (CIO) — always available for SEV-1

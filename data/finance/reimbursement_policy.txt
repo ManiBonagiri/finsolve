@@ -1,0 +1,108 @@
+FINSOLVE TECHNOLOGIES — EMPLOYEE REIMBURSEMENT POLICY
+Version 2.1 | Effective: January 1, 2024 | Approved by: Peter Pandey (CIO) & CFO
+
+═══════════════════════════════════════════════════════════
+1. PURPOSE
+═══════════════════════════════════════════════════════════
+This policy outlines the guidelines for reimbursement of business-related expenses
+incurred by FinSolve Technologies employees in the course of their duties.
+
+═══════════════════════════════════════════════════════════
+2. TRAVEL EXPENSES
+═══════════════════════════════════════════════════════════
+
+2.1 Domestic Air Travel
+    - Economy class only for all employees below C-Level.
+    - C-Level executives may travel Business class for flights > 3 hours.
+    - Maximum reimbursable: INR 15,000 per domestic one-way trip.
+    - Booking must be done via the company travel portal (MakeMyTrip Corporate).
+
+2.2 International Air Travel
+    - Economy class for all except C-Level.
+    - C-Level: Business class permitted.
+    - Maximum reimbursable (Economy): INR 80,000 per international round trip.
+    - Requires CFO pre-approval for trips above INR 50,000.
+
+2.3 Hotel Accommodation
+    - Domestic: INR 5,000 per night (INR 7,500 for metro cities: Mumbai, Delhi, Bangalore).
+    - International: INR 15,000 per night equivalent.
+    - C-Level: INR 10,000 domestic / INR 25,000 international.
+
+2.4 Local Transport
+    - Actuals reimbursed with receipts (cab/auto/metro).
+    - Personal vehicle: INR 12 per km (fuel reimbursement).
+    - No reimbursement for luxury cabs (Uber Black, Meru) unless pre-approved.
+
+═══════════════════════════════════════════════════════════
+3. MEALS & ENTERTAINMENT
+═══════════════════════════════════════════════════════════
+
+3.1 Daily Meal Allowance (during travel)
+    - Domestic travel: INR 500 per day.
+    - International travel: INR 1,500 per day (or equivalent in local currency).
+
+3.2 Client Entertainment
+    - Meals with clients: Up to INR 10,000 per event.
+    - Requires manager pre-approval and guest list submission.
+    - Alcohol is non-reimbursable unless explicitly pre-approved by CFO.
+
+3.3 Team Meals
+    - Team lunches/dinners: Up to INR 500 per person, max 20 people.
+    - Requires department head approval.
+
+═══════════════════════════════════════════════════════════
+4. EQUIPMENT & TECHNOLOGY
+═══════════════════════════════════════════════════════════
+
+4.1 Hardware
+    - Purchases up to INR 10,000: Department head approval.
+    - INR 10,001 to INR 1,00,000: Finance + CIO joint approval.
+    - Above INR 1,00,000: Board approval required.
+    - All hardware becomes company property.
+
+4.2 Software & Subscriptions
+    - Individual tool licenses: Up to INR 5,000/year — manager approval.
+    - Team tools: Procurement via IT department only.
+    - Personal software licenses are NOT reimbursable.
+
+4.3 Home Office (Remote Employees)
+    - One-time setup allowance: INR 25,000 (new joiners only).
+    - Monthly internet allowance: INR 1,000.
+
+═══════════════════════════════════════════════════════════
+5. TRAINING & PROFESSIONAL DEVELOPMENT
+═══════════════════════════════════════════════════════════
+    - Online courses: Up to INR 15,000 per year per employee.
+    - Certifications & exams: Up to INR 35,000 per year (job-relevant only).
+    - Conferences & workshops: Up to INR 50,000 per event with manager + HR approval.
+    - Books & learning materials: Up to INR 3,000 per year.
+
+═══════════════════════════════════════════════════════════
+6. NON-REIMBURSABLE EXPENSES
+═══════════════════════════════════════════════════════════
+The following expenses will NOT be reimbursed under any circumstances:
+    - Personal purchases (clothing, gifts, personal electronics).
+    - Gym memberships or personal wellness (unless company wellness program).
+    - Traffic fines, parking tickets, or legal penalties.
+    - Alcohol (unless pre-approved client entertainment).
+    - Personal travel or tourism during business trips.
+    - Expenses without valid receipts or invoices.
+
+═══════════════════════════════════════════════════════════
+7. SUBMISSION PROCESS
+═══════════════════════════════════════════════════════════
+Step 1: Submit expense claim within 30 days of incurring the expense.
+Step 2: Attach original receipts/invoices (digital scan accepted).
+Step 3: Submit via HR portal → "My Expenses" → "New Claim".
+Step 4: Manager reviews and approves within 3 business days.
+Step 5: Finance processes payment within 7 business days of approval.
+Step 6: Reimbursement credited to salary account.
+
+Late submissions (> 30 days) require CFO approval.
+
+═══════════════════════════════════════════════════════════
+8. ESCALATION & DISPUTES
+═══════════════════════════════════════════════════════════
+    - Disputed reimbursements: Raise with HR (hr@finsolve.com).
+    - Policy exceptions: Require CFO written approval.
+    - For queries: Contact finance@finsolve.com or ext. 2001.

@@ -1,0 +1,21 @@
+ReimbID,EmployeeID,Employee_Name,Department,Category,Description,Amount_INR,Date_Incurred,Date_Submitted,Receipt_Attached,Approved_By,Approval_Date,Payment_Date,Payment_Status,Notes
+RMB-001,E101,Ravi Kumar,Engineering,Travel,Flight Mumbai-Delhi for client meeting,13500,2024-01-08,2024-01-10,Yes,Peter Pandey,2024-01-12,2024-01-19,Paid,Economy class approved
+RMB-002,E205,Priya Sharma,Marketing,Meals,Client dinner - Oberoi Hotel,9800,2024-01-14,2024-01-15,Yes,Tony Sharma,2024-01-16,2024-01-23,Paid,4 pax client entertainment
+RMB-003,E310,Anita Desai,HR,Training,Leadership workshop registration fee,22000,2024-01-18,2024-01-20,Yes,Peter Pandey,2024-01-22,2024-01-29,Paid,External training approved
+RMB-004,E102,Karan Mehta,Finance,Software,Accounting software personal license,0,2024-01-30,2024-02-01,Yes,Peter Pandey,2024-02-02,N/A,Rejected,Personal licenses not reimbursable
+RMB-005,E401,Suresh Nair,Sales,Travel,Train ticket Bangalore-Chennai,2800,2024-02-03,2024-02-05,Yes,Tony Sharma,2024-02-06,2024-02-13,Paid,Client visit approved
+RMB-006,E203,Neha Joshi,Marketing,Events,Event supplies for product launch,11500,2024-02-09,2024-02-10,Yes,Tony Sharma,2024-02-11,2024-02-18,Paid,Within approved event budget
+RMB-007,E103,Amit Patel,Finance,Travel,Hotel stay - Delhi investor meet (2 nights),9800,2024-02-14,2024-02-15,Yes,Peter Pandey,2024-02-16,2024-02-23,Paid,INR 4900/night within policy
+RMB-008,E312,Divya Rao,HR,Recruitment,Job fair booth materials,8500,2024-02-28,2024-03-01,Yes,Peter Pandey,2024-03-03,2024-03-10,Paid,Banners + brochures
+RMB-009,E105,Meera Iyer,Finance,Office Supplies,Stationery and printing,4800,2024-03-08,2024-03-10,Yes,Karan Mehta,2024-03-12,2024-03-19,Paid,Monthly office supplies
+RMB-010,E502,Rohit Singh,Engineering,Equipment,External SSD 2TB for dev work,7500,2024-03-13,2024-03-15,Yes,Peter Pandey,2024-03-17,2024-03-24,Paid,IT approved peripheral
+RMB-011,E404,Kavya Reddy,Sales,Travel,Cab fare for client visits (monthly),5200,2024-03-28,2024-04-01,Yes,Tony Sharma,2024-04-03,2024-04-10,Paid,Local travel actuals
+RMB-012,E201,Sanjay Gupta,Marketing,Subscriptions,Industry report subscription,18000,2024-04-05,2024-04-07,Yes,Tony Sharma,2024-04-09,2024-04-16,Paid,Annual market research report
+RMB-013,E108,Lakshmi Nair,Finance,Travel,International flight - Singapore FinTech Summit,78500,2024-04-10,2024-04-12,Yes,Peter Pandey,2024-04-14,2024-04-21,Paid,Economy class - within INR 80k limit
+RMB-014,E306,Vikram Sharma,HR,Wellness,Team wellness session,15000,2024-04-20,2024-04-22,Yes,Peter Pandey,2024-04-24,2024-05-01,Paid,Approved wellness initiative
+RMB-015,E501,Pooja Menon,Engineering,Conference,PyCon India registration,5500,2024-05-01,2024-05-03,Yes,Peter Pandey,2024-05-05,2024-05-12,Paid,Technical conference
+RMB-016,E402,Arjun Kapoor,Sales,Entertainment,Golf outing with enterprise client,12000,2024-05-15,2024-05-17,Yes,Tony Sharma,2024-05-18,2024-05-25,Paid,Approved client entertainment
+RMB-017,E104,Sneha Patel,Finance,Miscellaneous,Gym membership reimbursement,0,2024-06-01,2024-06-03,Yes,Karan Mehta,2024-06-04,N/A,Rejected,Not covered under policy
+RMB-018,E504,Deepak Rao,Engineering,Travel,Hotel - client site visit Hyderabad (3 nights),14700,2024-06-10,2024-06-12,Yes,Peter Pandey,2024-06-14,2024-06-21,Paid,INR 4900/night as per policy
+RMB-019,E308,Nisha Jain,HR,Training,SHRM certification exam fee,32000,2024-07-05,2024-07-07,Yes,Peter Pandey,2024-07-09,2024-07-16,Paid,Professional certification approved
+RMB-020,E206,Rahul Verma,Marketing,Travel,Flight + hotel - Delhi marketing summit,31000,2024-07-20,2024-07-22,Yes,Tony Sharma,2024-07-24,2024-07-31,Paid,Within approved budget

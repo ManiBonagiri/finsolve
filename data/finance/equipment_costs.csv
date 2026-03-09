@@ -1,0 +1,21 @@
+AssetID,Asset_Name,Category,Department,Vendor,Purchase_Date,Cost_INR,Warranty_Until,Assigned_To,Location,Status,Depreciation_Rate,Current_Value
+EQ-001,Dell XPS 15 Laptop,Laptop,Engineering,Dell India,2024-01-05,125000,2027-01-05,Ravi Kumar,Bangalore HQ,Active,33%,83750
+EQ-002,MacBook Pro 14,Laptop,Marketing,Apple India,2024-01-10,185000,2027-01-10,Priya Sharma,Bangalore HQ,Active,33%,123550
+EQ-003,HP EliteBook 840,Laptop,Finance,HP India,2024-01-15,98000,2026-01-15,Anita Desai,Bangalore HQ,Active,33%,65660
+EQ-004,Dell PowerEdge R740 Server,Server,Engineering,Dell India,2024-02-01,450000,2027-02-01,IT Dept,Server Room,Active,25%,337500
+EQ-005,Cisco Catalyst 9200 Switch,Network,IT,Cisco India,2024-02-10,95000,2027-02-10,IT Dept,Server Room,Active,25%,71250
+EQ-006,Samsung 4K Monitor 32",Monitor,Design,Samsung India,2024-02-15,45000,2026-02-15,Creative Team,Bangalore HQ,Active,33%,30150
+EQ-007,Lenovo ThinkPad X1,Laptop,HR,Lenovo India,2024-03-01,112000,2027-03-01,Meera Iyer,Bangalore HQ,Active,33%,74960
+EQ-008,Canon ImageRunner Printer,Printer,Operations,Canon India,2024-03-10,78000,2026-03-10,Reception,Bangalore HQ,Active,25%,58500
+EQ-009,Logitech Video Conf Kit,AV Equipment,Conference,Logitech,2024-03-20,35000,2026-03-20,Conf Room A,Bangalore HQ,Active,33%,23450
+EQ-010,AWS Cloud Server (Annual),Cloud,Engineering,Amazon Web Services,2024-01-01,380000,2025-01-01,DevOps Team,Cloud,Active,100%,0
+EQ-011,Salesforce CRM License,Software,Sales,Salesforce India,2024-01-01,220000,2025-01-01,Sales Team,Cloud,Active,100%,0
+EQ-012,Adobe Creative Cloud,Software,Marketing,Adobe India,2024-01-01,85000,2025-01-01,Marketing Team,Cloud,Active,100%,0
+EQ-013,Jira & Confluence (Annual),Software,Engineering,Atlassian,2024-01-01,65000,2025-01-01,Engineering Team,Cloud,Active,100%,0
+EQ-014,HP LaserJet Pro,Printer,Finance,HP India,2024-04-01,42000,2026-04-01,Finance Dept,Bangalore HQ,Active,25%,31500
+EQ-015,iPad Pro 12.9 (x5),Tablet,Sales,Apple India,2024-04-15,375000,2027-04-15,Sales Team,Field,Active,33%,251250
+EQ-016,Dell UltraSharp Monitor,Monitor,Engineering,Dell India,2024-05-01,38000,2026-05-01,Dev Team,Bangalore HQ,Active,33%,25460
+EQ-017,Polycom Conference Phone,AV Equipment,Conference,Polycom,2024-05-10,28000,2026-05-10,Conf Room B,Bangalore HQ,Active,33%,18760
+EQ-018,NAS Storage Device 20TB,Storage,IT,Synology,2024-06-01,125000,2027-06-01,IT Dept,Server Room,Active,25%,93750
+EQ-019,Standing Desk (x10),Furniture,Operations,Godrej Interio,2024-06-15,180000,N/A,Various,Bangalore HQ,Active,10%,171000
+EQ-020,Ergonomic Chair (x20),Furniture,Operations,Herman Miller,2024-07-01,460000,2029-07-01,Various,Bangalore HQ,Active,10%,437000

@@ -1,0 +1,15 @@
+CampaignID,Campaign_Name,Type,Channel,Target_Audience,Start_Date,End_Date,Budget_INR,Amount_Spent_INR,Impressions,Reach,Clicks,CTR,Leads_Generated,Qualified_Leads,Conversions,Conversion_Rate,Revenue_Generated_INR,ROI,Cost_Per_Lead,Cost_Per_Conversion,Status,Campaign_Manager
+MKT-C001,Q1 Brand Awareness Blitz,Awareness,Google Ads,SMEs & Startups,2024-01-01,2024-01-31,200000,195000,1250000,980000,48750,3.9%,1560,780,312,20.0%,5800000,2874.4%,125,625,Completed,Priya Sharma
+MKT-C002,FinSolve App Launch,App Install,Instagram + Facebook,18-35 Urban Professionals,2024-01-15,2024-02-15,150000,147500,950000,720000,38000,4.0%,1520,608,380,25.0%,3100000,2001.7%,97,388,Completed,Ananya Singh
+MKT-C003,SME Loan Feature,Lead Generation,LinkedIn,SME Business Owners,2024-02-01,2024-02-29,180000,172000,620000,420000,18600,3.0%,930,558,186,20.0%,4200000,2341.9%,185,925,Completed,Sanjay Gupta
+MKT-C004,Tax Season Push,Seasonal,Facebook + Google,Salaried Individuals,2024-03-01,2024-03-31,120000,119000,800000,610000,32000,4.0%,2560,1024,512,20.0%,1950000,1538.7%,46,232,Completed,Priya Sharma
+MKT-C005,Enterprise Outreach Q1,B2B,Email Marketing,CXOs & Finance Heads,2024-04-01,2024-04-30,50000,47000,0,28500,0,0.0%,380,190,76,20.0%,5200000,10963.8%,124,618,Completed,Sanjay Gupta
+MKT-C006,Spring Product Feature,Product,YouTube Pre-roll,Tech-Savvy Millennials,2024-05-01,2024-05-31,220000,210000,1500000,1100000,45000,3.0%,900,450,135,15.0%,2800000,1233.3%,233,1556,Completed,Rahul Verma
+MKT-C007,Referral Rewards Program,Referral,Multi-channel,Existing Customers,2024-06-01,2024-06-30,100000,98000,0,45000,0,0.0%,1200,960,480,40.0%,6500000,6532.7%,82,204,Completed,Priya Sharma
+MKT-C008,Monsoon Savings Drive,Seasonal,Google + Meta,25-45 Age Group,2024-07-01,2024-07-31,130000,127500,780000,590000,27300,3.5%,819,410,164,20.0%,2100000,1547.1%,156,777,Completed,Ananya Singh
+MKT-C009,Back to Business Q3,B2B,LinkedIn + Email,SME Founders,2024-08-01,2024-08-31,160000,155000,540000,310000,16200,3.0%,972,486,195,20.1%,3800000,2351.6%,159,795,Completed,Sanjay Gupta
+MKT-C010,FinSolve Growth Summit,Event,Multi-channel,Enterprise Clients,2024-09-10,2024-09-10,250000,238000,0,1200,0,0.0%,180,144,72,40.0%,9800000,4018.5%,1322,3306,Completed,Sanjay Gupta
+MKT-C011,Diwali Bonanza,Festive,Google + Meta + YouTube,All Segments,2024-10-15,2024-11-05,300000,295000,2000000,1500000,80000,4.0%,3200,1600,640,20.0%,9800000,3220.3%,92,461,Completed,Priya Sharma
+MKT-C012,Enterprise Q4 Push,B2B,LinkedIn + Email,Finance Directors,2024-11-01,2024-11-30,180000,174000,480000,280000,14400,3.0%,864,518,173,20.0%,6200000,3463.2%,201,1006,Completed,Sanjay Gupta
+MKT-C013,Year-End Mega Sale,Seasonal,Multi-channel,All Segments,2024-12-01,2024-12-31,250000,242000,1800000,1350000,72000,4.0%,2880,1440,576,20.0%,8600000,3453.7%,84,420,Completed,Rahul Verma
+MKT-C014,New Year 2025 Launch,Brand,Instagram + YouTube,Gen Z & Millennials,2025-01-01,2025-01-15,120000,98000,650000,490000,26000,4.0%,780,390,156,20.0%,2400000,2349.0%,126,628,Active,Ananya Singh

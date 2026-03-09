@@ -1,0 +1,162 @@
+FINSOLVE TECHNOLOGIES — TECHNICAL ARCHITECTURE DOCUMENT
+Version 4.2 | Last Updated: March 2024 | Owner: Peter Pandey (CIO) & Rohit Singh (Lead Engineer)
+
+═══════════════════════════════════════════════════════════
+1. SYSTEM OVERVIEW
+═══════════════════════════════════════════════════════════
+
+FinSolve Platform is a cloud-native, microservices-based FinTech application
+serving 860+ active customers across SME, Enterprise, and Individual segments.
+
+Core Modules:
+  - FinSolve Dashboard       : Real-time financial insights & analytics
+  - Tax & GST Module         : Automated tax filing & compliance
+  - Payroll Engine           : End-to-end payroll processing
+  - Expense Tracker          : AI-powered expense categorization
+  - Investment Tracker       : Portfolio management & analytics
+  - Loan Management          : EMI tracking & loan analytics
+  - Custom Reports           : Drag-and-drop enterprise reporting
+  - AI Chatbot (RAG-RBAC)    : Role-based intelligent assistant (In Development)
+
+═══════════════════════════════════════════════════════════
+2. TECH STACK
+═══════════════════════════════════════════════════════════
+
+Frontend:
+  - React 18.x + TypeScript
+  - Tailwind CSS + ShadcnUI
+  - Redux Toolkit (state management)
+  - React Query (data fetching & caching)
+  - Recharts (data visualization)
+  - Vite (build tool)
+
+Backend:
+  - Python 3.11 + FastAPI (primary API)
+  - Node.js 20 + Express (legacy services)
+  - PostgreSQL 15 (primary database)
+  - Redis 7 (caching & session management)
+  - Celery + Redis (async task queue)
+  - Elasticsearch 8 (search & audit logs)
+
+AI / ML Layer:
+  - Python (LangChain, HuggingFace Transformers)
+  - Groq API — Llama 3 70B (LLM inference)
+  - ChromaDB (vector store for RAG)
+  - sentence-transformers (embeddings)
+  - scikit-learn (anomaly detection models)
+
+Infrastructure:
+  - AWS (primary cloud) — Mumbai region (ap-south-1)
+  - EC2 (application servers), RDS (PostgreSQL), ElastiCache (Redis)
+  - S3 (document & media storage)
+  - CloudFront (CDN)
+  - Route53 (DNS)
+  - AWS WAF + Shield (security)
+
+DevOps:
+  - Docker + Docker Compose (containerisation)
+  - Kubernetes (EKS) for production orchestration
+  - GitHub Actions (CI/CD pipelines)
+  - Terraform (infrastructure as code)
+  - Prometheus + Grafana (monitoring)
+  - PagerDuty (incident alerting)
+  - Sentry (error tracking)
+
+═══════════════════════════════════════════════════════════
+3. SYSTEM ARCHITECTURE
+═══════════════════════════════════════════════════════════
+
+  [Client Layer]
+    Web App (React) | Mobile App (React Native) | API Consumers
+
+          ↓ HTTPS
+  [API Gateway — AWS API Gateway]
+    Rate limiting | Auth verification | SSL termination
+
+          ↓
+  [Load Balancer — AWS ALB]
+
+          ↓
+  [Microservices Layer — EKS Pods]
+    ├── Auth Service          (JWT issuance, OAuth2, RBAC)
+    ├── User Service          (Profile, preferences, roles)
+    ├── Finance Service       (Accounting, reporting, analytics)
+    ├── Payroll Service       (Salary processing, payslips)
+    ├── Tax Service           (ITR, GST computation & filing)
+    ├── Notification Service  (Email, SMS, push alerts)
+    ├── AI/RAG Service        (Chatbot, document intelligence)
+    └── Analytics Service     (Custom reports, dashboards)
+
+          ↓
+  [Data Layer]
+    ├── PostgreSQL RDS        (Transactional data)
+    ├── Redis ElastiCache     (Sessions, cache, queues)
+    ├── S3                    (Documents, exports, backups)
+    ├── ChromaDB              (Vector embeddings for RAG)
+    └── Elasticsearch         (Search, audit logs)
+
+═══════════════════════════════════════════════════════════
+4. SECURITY ARCHITECTURE
+═══════════════════════════════════════════════════════════
+
+Authentication & Authorisation:
+  - JWT tokens (access: 1hr, refresh: 7 days)
+  - OAuth2 (Google, Microsoft SSO for Enterprise)
+  - Role-Based Access Control (RBAC) — 6 role levels
+  - Multi-Factor Authentication (TOTP) for C-Level & Finance
+
+Data Security:
+  - AES-256 encryption at rest (all databases & S3)
+  - TLS 1.3 in transit
+  - PII data masked in logs
+  - Database field-level encryption for Aadhaar, PAN, bank details
+  - Regular penetration testing (quarterly)
+
+Compliance:
+  - RBI IT Framework compliant
+  - ISO 27001 certified (since 2023)
+  - SOC 2 Type II audit (in progress)
+  - DPDP Act (Digital Personal Data Protection) compliant
+  - VAPT reports maintained quarterly
+
+Network Security:
+  - VPC with private subnets for all databases
+  - AWS WAF rules (OWASP Top 10)
+  - DDoS protection via AWS Shield Standard
+  - IP whitelisting for admin endpoints
+
+═══════════════════════════════════════════════════════════
+5. DATABASE SCHEMA — KEY TABLES
+═══════════════════════════════════════════════════════════
+
+users               : id, name, email, role, department, created_at, status
+organisations       : id, name, type, plan, billing_cycle, created_at
+transactions        : id, org_id, amount, type, category, date, status
+payroll_runs        : id, org_id, month, year, total_amount, status, processed_at
+tax_filings         : id, org_id, type(ITR/GST), period, status, filed_at
+documents           : id, org_id, type, s3_key, size, uploaded_by, created_at
+audit_logs          : id, user_id, action, entity, changes, ip, timestamp
+embeddings_meta     : id, doc_id, namespace, chunk_index, token_count, created_at
+
+═══════════════════════════════════════════════════════════
+6. API STANDARDS
+═══════════════════════════════════════════════════════════
+
+  Base URL         : https://api.finsolve.com/v2
+  Auth Header      : Authorization: Bearer <JWT_TOKEN>
+  Content Type     : application/json
+  Versioning       : URL-based (/v1, /v2)
+  Rate Limiting    : 1000 req/min (standard), 5000 req/min (enterprise)
+  Pagination       : cursor-based (?cursor=<id>&limit=50)
+
+Response Format:
+  {
+    "success": true,
+    "data": { ... },
+    "meta": { "page": 1, "total": 100 },
+    "error": null
+  }
+
+Error Codes:
+  400 Bad Request | 401 Unauthorized | 403 Forbidden
+  404 Not Found   | 422 Validation   | 429 Rate Limited | 500 Server Error

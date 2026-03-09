@@ -1,0 +1,24 @@
+TicketID,Title,Type,Priority,Status,Assignee,Reporter,Sprint,Story_Points,Created_Date,Updated_Date,Resolved_Date,Labels,Description
+FINS-380,RAG-RBAC Chatbot — Project Setup,Task,High,Done,Rohit Singh,Peter Pandey,Sprint-18,3,2024-01-08,2024-01-10,2024-01-10,AI;Chatbot,Set up project repo and folder structure for RAG chatbot
+FINS-381,Design RBAC Role-Namespace Mapping,Task,High,Done,Ravi Kumar,Peter Pandey,Sprint-18,2,2024-01-08,2024-01-11,2024-01-11,AI;RBAC,Define which roles can access which data namespaces
+FINS-382,Implement JWT Authentication,Feature,High,Done,Ravi Kumar,Rohit Singh,Sprint-18,5,2024-01-08,2024-01-14,2024-01-14,Auth;Security,Build login and JWT token issuance endpoint in FastAPI
+FINS-383,ChromaDB Vector Store Integration,Feature,High,Done,Rohit Singh,Peter Pandey,Sprint-18,5,2024-01-08,2024-01-15,2024-01-15,AI;RAG,Integrate ChromaDB with namespace-based collections
+FINS-384,Document Ingestion Pipeline,Feature,High,Done,Pooja Menon,Rohit Singh,Sprint-19,5,2024-01-22,2024-01-28,2024-01-28,AI;RAG,Build script to chunk and embed department documents
+FINS-385,RAG Retrieval Engine,Feature,High,Done,Rohit Singh,Peter Pandey,Sprint-19,8,2024-01-22,2024-02-02,2024-02-02,AI;RAG,Implement vector search with namespace filtering
+FINS-386,Groq LLM Integration,Feature,High,Done,Ravi Kumar,Rohit Singh,Sprint-19,5,2024-01-22,2024-01-31,2024-01-31,AI;LLM,Connect Groq API with Llama3-70b for response generation
+FINS-387,RBAC Middleware for FastAPI,Feature,High,Done,Ravi Kumar,Peter Pandey,Sprint-20,5,2024-02-05,2024-02-12,2024-02-12,Auth;RBAC,Role enforcement middleware — block unauthorized namespace access
+FINS-388,Streamlit Chat UI,Feature,Medium,Done,Pooja Menon,Sanjay Gupta,Sprint-20,5,2024-02-05,2024-02-14,2024-02-14,Frontend;Chatbot,Build chat interface with role badge and login screen
+FINS-389,Unit Tests — Auth & RBAC,Task,High,Done,Ravi Kumar,Rohit Singh,Sprint-20,3,2024-02-05,2024-02-13,2024-02-13,Testing;Auth,Write unit tests for all role boundaries
+FINS-390,GST Calculation Bug — Interstate,Bug,Critical,Done,Ravi Kumar,Karan Mehta,Sprint-20,3,2024-02-25,2024-02-27,2024-02-27,Bug;Tax,Fix wrong GST calculation for interstate B2B transactions
+FINS-391,Integration Tests — RAG Pipeline,Task,High,Done,Pooja Menon,Rohit Singh,Sprint-21,5,2024-02-19,2024-02-28,2024-02-28,Testing;RAG,End-to-end tests for retrieval and response generation
+FINS-392,API Docs — Chatbot Endpoints,Task,Medium,Done,Deepak Rao,Rohit Singh,Sprint-21,2,2024-02-19,2024-02-24,2024-02-24,Docs;API,Document all chatbot API endpoints in OpenAPI spec
+FINS-393,Docker Containerisation — Chatbot,Task,High,Done,Deepak Rao,Rohit Singh,Sprint-21,3,2024-02-19,2024-02-25,2024-02-25,DevOps;Docker,Dockerise FastAPI backend and Streamlit frontend
+FINS-394,CI/CD Pipeline — Chatbot Service,Task,High,In Progress,Deepak Rao,Peter Pandey,Sprint-22,5,2024-03-04,2024-03-10,,DevOps;CI-CD,GitHub Actions pipeline for chatbot service deployment
+FINS-395,Performance Test — RAG Latency,Task,Medium,In Progress,Rohit Singh,Peter Pandey,Sprint-22,3,2024-03-04,2024-03-08,,Performance;AI,Measure and optimise RAG retrieval + LLM response latency
+FINS-396,Add Source Citation to Responses,Feature,Medium,In Progress,Ravi Kumar,Peter Pandey,Sprint-22,3,2024-03-04,2024-03-09,,AI;Chatbot,Append source document name to chatbot responses
+FINS-397,Export Chat History Feature,Feature,Low,To Do,Pooja Menon,Sanjay Gupta,Sprint-23,3,2024-03-04,2024-03-04,,Chatbot;Feature,Allow users to export their chat history as PDF
+FINS-398,Dark Mode — Streamlit UI,Feature,Low,To Do,Anita Desai,Neha Joshi,Sprint-23,2,2024-03-04,2024-03-04,,Frontend;UI,Add dark mode toggle to Streamlit chat interface
+FINS-399,Multi-language Support (Hindi),Feature,Medium,Backlog,Ravi Kumar,Tony Sharma,Backlog,8,2024-03-04,2024-03-04,,AI;i18n,Support Hindi queries in RAG chatbot
+FINS-400,Admin Dashboard — Usage Analytics,Feature,Medium,Backlog,Rohit Singh,Peter Pandey,Backlog,8,2024-03-04,2024-03-04,,Admin;Analytics,Build admin view for chatbot usage and query analytics
+FINS-401,Redis Caching — RAG Responses,Feature,Medium,Backlog,Deepak Rao,Rohit Singh,Backlog,5,2024-03-04,2024-03-04,,Performance;Cache,Cache frequent RAG responses in Redis to reduce LLM calls
+FINS-402,Mobile App — Chatbot Integration,Feature,Low,Backlog,Anita Desai,Tony Sharma,Backlog,13,2024-03-04,2024-03-04,,Mobile;Chatbot,Integrate RAG chatbot into React Native mobile app

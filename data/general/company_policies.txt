@@ -1,0 +1,144 @@
+FINSOLVE TECHNOLOGIES — COMPANY POLICIES HANDBOOK
+Version 3.1 | Effective: January 1, 2024 | Approved by: Tony Sharma (CEO)
+
+═══════════════════════════════════════════════════════════
+1. CODE OF CONDUCT
+═══════════════════════════════════════════════════════════
+
+1.1 Professional Behaviour
+    All FinSolve employees are expected to:
+    - Treat every colleague, client, and vendor with respect and dignity.
+    - Maintain a positive, collaborative, and inclusive work environment.
+    - Communicate professionally — in person, over email, Slack, or calls.
+    - Represent FinSolve's values when interacting with external parties.
+    - Report any breach of conduct to HR immediately.
+
+1.2 Zero Tolerance Policy
+    FinSolve has zero tolerance for:
+    - Harassment (sexual, verbal, physical, or online) of any form.
+    - Discrimination based on gender, religion, caste, age, or disability.
+    - Bullying, intimidation, or creating a hostile work environment.
+    - Substance abuse on company premises or during company events.
+    Violations will result in immediate disciplinary action, up to termination.
+
+1.3 Conflict of Interest
+    Employees must disclose:
+    - Any outside employment or business interest.
+    - Relationships with vendors, clients, or competitors.
+    - Any personal financial interest in a company decision.
+    Disclosures must be submitted in writing to hr@finsolve.com annually.
+
+1.4 Social Media Policy
+    - Do not share confidential company data, financials, or product roadmaps.
+    - Do not post negative content about FinSolve, clients, or colleagues.
+    - If posting about your work, add disclaimer: "Views are my own."
+    - Do not impersonate FinSolve on social media.
+    - Marketing team handles all official FinSolve social media accounts.
+
+═══════════════════════════════════════════════════════════
+2. DATA PRIVACY & CONFIDENTIALITY POLICY
+═══════════════════════════════════════════════════════════
+
+2.1 Confidential Information
+    The following are strictly confidential:
+    - Customer data, financial records, and PII (Personally Identifiable Info)
+    - Product roadmaps, source code, and technical architecture
+    - Business strategies, pricing, and unreleased features
+    - Employee salary details, performance ratings, and HR records
+
+2.2 Data Handling Rules
+    - Never share customer data outside the organization without written consent.
+    - Do not store company data on personal devices without IT approval.
+    - Always lock your screen when stepping away from your workstation.
+    - Use only company-approved cloud storage (Google Drive / AWS S3).
+    - Do not email sensitive data to personal email accounts.
+
+2.3 NDA (Non-Disclosure Agreement)
+    All employees sign an NDA upon joining. The NDA remains in effect for
+    2 years after employment ends. Violation may result in legal action.
+
+2.4 Data Breach Reporting
+    If you suspect a data breach or accidental disclosure:
+    - Report immediately to security@finsolve.com and your manager.
+    - Do not attempt to investigate or fix it yourself.
+    - Response team will be activated within 1 hour of report.
+
+═══════════════════════════════════════════════════════════
+3. IT & DEVICE USAGE POLICY
+═══════════════════════════════════════════════════════════
+
+3.1 Acceptable Use
+    Company devices and networks must be used primarily for work purposes.
+    Permitted personal use: Checking personal email, light browsing during breaks.
+    Prohibited: Downloading pirated content, visiting inappropriate websites,
+    cryptocurrency mining, or running personal businesses on company resources.
+
+3.2 Password Policy
+    - Minimum 12 characters with uppercase, lowercase, numbers, and symbols.
+    - Change passwords every 90 days (prompted by system).
+    - Never share passwords with anyone, including IT or HR.
+    - Use the company-approved password manager (1Password) for storing credentials.
+    - Enable 2FA (Two-Factor Authentication) on all company accounts.
+
+3.3 Email & Communication
+    - Use company email (firstname.lastname@finsolve.com) for all work communication.
+    - Do not use personal email for work-related discussions.
+    - Be cautious of phishing emails — report suspicious mails to it-support@finsolve.com.
+    - Email retention policy: Emails are archived for 5 years.
+
+═══════════════════════════════════════════════════════════
+4. WORKPLACE SAFETY POLICY
+═══════════════════════════════════════════════════════════
+
+4.1 Office Safety Rules
+    - Emergency exits are clearly marked — familiarise yourself on Day 1.
+    - Fire drill is conducted every 6 months. Attendance is mandatory.
+    - Do not block emergency exits with boxes or furniture.
+    - Report any safety hazards to the Facilities team (facilities@finsolve.com).
+
+4.2 Health & Wellbeing
+    - First aid kits are available at Reception and each floor pantry.
+    - Company doctor available every Tuesday 11 AM – 1 PM (Ground floor clinic).
+    - Mental health support: Free 3 sessions/year with certified counselor.
+      Book via hr@finsolve.com (strictly confidential).
+    - Ergonomic assessments available on request from HR.
+
+4.3 COVID & Infectious Disease Policy
+    - Employees feeling unwell should work from home — no need to come to office.
+    - Masks optional inside office but recommended in crowded areas.
+    - Sanitisers available at all entrances and common areas.
+
+═══════════════════════════════════════════════════════════
+5. TRAVEL & EXPENSE POLICY (SUMMARY)
+═══════════════════════════════════════════════════════════
+    Full policy document available on HR Portal → "Policies" → "Travel & Expenses"
+
+    Key limits:
+    - Domestic flight      : Economy, up to INR 15,000 per trip
+    - Domestic hotel       : INR 5,000/night (INR 7,500 in metro cities)
+    - International flight : Economy, up to INR 80,000 round trip
+    - Meal allowance       : INR 500/day domestic, INR 1,500/day international
+    - Client entertainment : Up to INR 10,000 per event (pre-approval required)
+    - Submit expenses within 30 days with receipts via HR portal.
+
+═══════════════════════════════════════════════════════════
+6. GRIEVANCE REDRESSAL POLICY
+═══════════════════════════════════════════════════════════
+
+    Step 1: Raise with your direct manager (informal resolution).
+    Step 2: If unresolved, escalate to HR Business Partner.
+    Step 3: Formal written complaint to HR Manager (Divya Rao).
+    Step 4: Final escalation to CEO (Tony Sharma) for unresolved cases.
+
+    Anonymous grievance: grievance@finsolve.com (monitored only by HR Manager)
+    Resolution timeline: 7 business days from formal complaint receipt.
+    Anti-retaliation: FinSolve guarantees no retaliation for good-faith grievances.
+
+═══════════════════════════════════════════════════════════
+7. ENVIRONMENT & SUSTAINABILITY POLICY
+═══════════════════════════════════════════════════════════
+    - FinSolve is committed to a paperless-first office. Print only when necessary.
+    - Recycle bins available on every floor for paper, plastic, and e-waste.
+    - Office lights and ACs auto-off at 10 PM (override available via Facilities).
+    - Remote work encouraged to reduce commute-related carbon footprint.
+    - FinSolve plants 10 trees for every new employee hired (via GreenIndia NGO).

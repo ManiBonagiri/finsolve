@@ -1,0 +1,43 @@
+EmployeeID,Employee_Name,Department,Month,Year,Total_Working_Days,Days_Present,Days_Absent,Days_WFH,Half_Days,Late_Arrivals,Early_Departures,Overtime_Hours,Leave_Type,Leave_Days,Attendance_Percentage,Status
+E101,Ravi Kumar,Engineering,January,2024,23,21,2,5,0,1,0,8,Sick Leave,2,91.3%,Good
+E101,Ravi Kumar,Engineering,February,2024,21,21,0,6,0,0,0,12,None,0,100.0%,Excellent
+E101,Ravi Kumar,Engineering,March,2024,22,20,2,4,1,2,1,6,Casual Leave,2,90.9%,Good
+E102,Karan Mehta,Finance,January,2024,23,23,0,3,0,0,0,4,None,0,100.0%,Excellent
+E102,Karan Mehta,Finance,February,2024,21,19,2,4,0,1,0,2,Sick Leave,2,90.5%,Good
+E102,Karan Mehta,Finance,March,2024,22,22,0,5,0,0,0,3,None,0,100.0%,Excellent
+E103,Amit Patel,Finance,January,2024,23,22,1,4,0,0,0,6,Casual Leave,1,95.7%,Good
+E103,Amit Patel,Finance,February,2024,21,18,3,3,0,0,0,4,Annual Leave,3,85.7%,Average
+E103,Amit Patel,Finance,March,2024,22,21,1,5,0,1,0,5,Sick Leave,1,95.5%,Good
+E201,Sanjay Gupta,Marketing,January,2024,23,23,0,2,0,0,0,2,None,0,100.0%,Excellent
+E201,Sanjay Gupta,Marketing,February,2024,21,20,1,3,0,1,0,0,Casual Leave,1,95.2%,Good
+E201,Sanjay Gupta,Marketing,March,2024,22,19,3,4,0,0,0,0,Annual Leave,3,86.4%,Average
+E202,Priya Sharma,Marketing,January,2024,23,22,1,6,0,0,0,4,Sick Leave,1,95.7%,Good
+E202,Priya Sharma,Marketing,February,2024,21,21,0,7,0,0,0,6,None,0,100.0%,Excellent
+E202,Priya Sharma,Marketing,March,2024,22,20,2,5,0,2,0,2,Casual Leave,2,90.9%,Good
+E301,Divya Rao,HR,January,2024,23,23,0,1,0,0,0,3,None,0,100.0%,Excellent
+E301,Divya Rao,HR,February,2024,21,21,0,2,0,0,0,2,None,0,100.0%,Excellent
+E301,Divya Rao,HR,March,2024,22,20,2,2,0,0,0,1,Sick Leave,2,90.9%,Good
+E303,Nisha Jain,HR,January,2024,23,21,2,4,0,3,1,0,Sick Leave,2,91.3%,Good
+E303,Nisha Jain,HR,February,2024,21,18,3,3,1,2,0,0,Casual Leave,3,85.7%,Average
+E303,Nisha Jain,HR,March,2024,22,22,0,5,0,1,0,0,None,0,100.0%,Excellent
+E401,Suresh Nair,Sales,January,2024,23,20,3,0,0,0,0,10,Annual Leave,3,87.0%,Average
+E401,Suresh Nair,Sales,February,2024,21,21,0,0,0,0,0,15,None,0,100.0%,Excellent
+E401,Suresh Nair,Sales,March,2024,22,21,1,0,0,0,0,12,Casual Leave,1,95.5%,Good
+E402,Arjun Kapoor,Sales,January,2024,23,22,1,0,0,1,0,8,Sick Leave,1,95.7%,Good
+E402,Arjun Kapoor,Sales,February,2024,21,21,0,0,0,0,0,10,None,0,100.0%,Excellent
+E402,Arjun Kapoor,Sales,March,2024,22,19,3,0,1,2,1,5,Casual Leave,3,86.4%,Average
+E501,Rohit Singh,Engineering,January,2024,23,22,1,8,0,0,0,6,Sick Leave,1,95.7%,Good
+E501,Rohit Singh,Engineering,February,2024,21,21,0,9,0,0,0,8,None,0,100.0%,Excellent
+E501,Rohit Singh,Engineering,March,2024,22,20,2,7,0,1,0,4,Casual Leave,2,90.9%,Good
+E502,Pooja Menon,Engineering,January,2024,23,23,0,10,0,0,0,2,None,0,100.0%,Excellent
+E502,Pooja Menon,Engineering,February,2024,21,19,2,8,0,2,1,0,Sick Leave,2,90.5%,Good
+E502,Pooja Menon,Engineering,March,2024,22,21,1,9,1,0,0,0,Casual Leave,1,95.5%,Good
+E503,Deepak Rao,Engineering,January,2024,23,21,2,9,0,1,0,5,Sick Leave,2,91.3%,Good
+E503,Deepak Rao,Engineering,February,2024,21,20,1,8,0,0,0,7,Casual Leave,1,95.2%,Good
+E503,Deepak Rao,Engineering,March,2024,22,22,0,10,0,0,0,9,None,0,100.0%,Excellent
+E504,Anita Desai,Engineering,January,2024,23,20,3,6,1,4,2,0,Casual Leave,3,87.0%,Average
+E504,Anita Desai,Engineering,February,2024,21,17,4,5,1,3,1,0,Sick Leave,4,81.0%,Poor
+E504,Anita Desai,Engineering,March,2024,22,21,1,7,0,2,1,0,Casual Leave,1,95.5%,Good
+E505,Peter Pandey,Engineering,January,2024,23,22,1,3,0,0,0,15,Annual Leave,1,95.7%,Good
+E505,Peter Pandey,Engineering,February,2024,21,21,0,4,0,0,0,18,None,0,100.0%,Excellent
+E505,Peter Pandey,Engineering,March,2024,22,22,0,5,0,0,0,20,None,0,100.0%,Excellent

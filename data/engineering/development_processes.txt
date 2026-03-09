@@ -1,0 +1,187 @@
+FINSOLVE TECHNOLOGIES — DEVELOPMENT PROCESS & ENGINEERING GUIDELINES
+Version 2.5 | Owner: Rohit Singh (Lead Engineer) | Updated: March 2024
+
+═══════════════════════════════════════════════════════════
+1. DEVELOPMENT WORKFLOW — GITFLOW
+═══════════════════════════════════════════════════════════
+
+Branch Strategy:
+  main          → Production-ready code only. Protected branch.
+  develop       → Integration branch. All features merge here first.
+  feature/*     → New features. Branch from develop.
+  bugfix/*      → Bug fixes. Branch from develop.
+  hotfix/*      → Critical production fixes. Branch from main.
+  release/*     → Release preparation. Branch from develop.
+
+Branch Naming Convention:
+  feature/FINS-<ticket>-short-description
+  bugfix/FINS-<ticket>-short-description
+  hotfix/FINS-<ticket>-short-description
+
+Example:
+  feature/FINS-412-rag-rbac-chatbot
+  bugfix/FINS-415-gst-calculation-fix
+  hotfix/FINS-420-auth-token-expiry
+
+Commit Message Format (Conventional Commits):
+  <type>(<scope>): <short description>
+
+  Types: feat | fix | docs | style | refactor | test | chore | perf
+  Example: feat(auth): add JWT refresh token rotation
+
+═══════════════════════════════════════════════════════════
+2. CODE REVIEW PROCESS
+═══════════════════════════════════════════════════════════
+
+Pull Request Requirements:
+  ✅ PR description filled with: What, Why, How, Testing done
+  ✅ Linked to JIRA ticket
+  ✅ All CI checks passing (lint, tests, security scan)
+  ✅ Minimum 2 approvals required (1 must be tech lead)
+  ✅ No unresolved review comments
+  ✅ Branch up to date with develop
+
+PR Size Guidelines:
+  - Ideal PR: < 400 lines changed
+  - Large PR (400–800 lines): Allowed with justification
+  - Extra Large PR (> 800 lines): Must be split or pre-approved by Lead
+
+Review SLA:
+  - First review: Within 4 business hours
+  - Follow-up reviews: Within 2 business hours
+  - Hotfixes: Within 1 hour (escalate if needed)
+
+Code Quality Checklist:
+  ✅ No hardcoded secrets or credentials
+  ✅ Input validation on all endpoints
+  ✅ Error handling with meaningful messages
+  ✅ Logging added (no sensitive data in logs)
+  ✅ Unit tests written (minimum 80% coverage)
+  ✅ API documentation updated (if applicable)
+  ✅ No commented-out dead code
+
+═══════════════════════════════════════════════════════════
+3. CI/CD PIPELINE
+═══════════════════════════════════════════════════════════
+
+Pipeline: GitHub Actions → AWS EKS
+
+Stage 1 — On Pull Request:
+  → Code lint (flake8/ESLint)
+  → Type checking (mypy/TypeScript)
+  → Unit tests (pytest/Jest) — must pass 100%
+  → Code coverage check — minimum 80%
+  → Security scan (Bandit + Trivy)
+  → SonarQube quality gate
+
+Stage 2 — On Merge to Develop:
+  → Build Docker image
+  → Push to AWS ECR (dev tag)
+  → Deploy to DEV environment
+  → Run integration tests
+  → Slack notification
+
+Stage 3 — On Merge to Release:
+  → Build production Docker image
+  → Deploy to STAGING environment
+  → Run full regression test suite
+  → Performance tests (Locust)
+  → Penetration test scan (OWASP ZAP)
+  → QA sign-off required
+
+Stage 4 — On Merge to Main:
+  → Blue-Green deployment to PRODUCTION
+  → Smoke tests post-deployment
+  → Rollback if health check fails
+  → PagerDuty alert + Slack notification
+  → Release notes auto-generated
+
+Deployment Environments:
+  DEV     → dev.finsolve.internal      (auto-deploy on commit)
+  STAGING → staging.finsolve.com       (manual trigger after QA)
+  PROD    → app.finsolve.com           (manual trigger + approval)
+
+═══════════════════════════════════════════════════════════
+4. SPRINT & AGILE PROCESS
+═══════════════════════════════════════════════════════════
+
+Sprint Duration:    2 weeks
+Sprint Start:       Monday 10 AM
+Sprint End:         Friday (last day of sprint)
+
+Ceremonies:
+  Sprint Planning    : Monday 10-12 AM (first day of sprint)
+  Daily Standup      : 9:30–9:45 AM every day (15 min max)
+  Sprint Review      : Friday 3-4 PM (demo to stakeholders)
+  Retrospective      : Friday 4-5 PM (team only)
+  Backlog Grooming   : Wednesday 3-4 PM (mid-sprint)
+
+Standup Format (Each engineer answers):
+  1. What did I complete yesterday?
+  2. What am I working on today?
+  3. Any blockers?
+
+Story Points Scale (Fibonacci):
+  1 → Trivial (< 1 hour)
+  2 → Small (half day)
+  3 → Medium (1 day)
+  5 → Large (2-3 days)
+  8 → Extra Large (full sprint, consider splitting)
+  13 → Epic (must be split before sprint)
+
+Team Velocity (Average FY2024): 42 story points / sprint
+
+JIRA Board Columns:
+  Backlog → To Do → In Progress → In Review → In Testing → Done
+
+═══════════════════════════════════════════════════════════
+5. TESTING STANDARDS
+═══════════════════════════════════════════════════════════
+
+Testing Pyramid:
+  Unit Tests          : 70% — pytest / Jest
+  Integration Tests   : 20% — pytest + TestContainers
+  E2E Tests           : 10% — Playwright
+
+Coverage Requirements:
+  - Minimum: 80% line coverage
+  - Critical services (Auth, Payments): 95% coverage
+  - New features: Must ship with tests
+
+Test Naming Convention:
+  test_<function>_<scenario>_<expected_result>
+  Example: test_login_invalid_password_returns_401
+
+Performance Benchmarks:
+  - API response time P95: < 200ms
+  - API response time P99: < 500ms
+  - Dashboard load time: < 2 seconds
+  - Report generation: < 5 seconds
+
+Load Testing (Monthly):
+  - Simulate 5,000 concurrent users
+  - Target: Zero errors, P95 < 300ms under load
+
+═══════════════════════════════════════════════════════════
+6. INCIDENT MANAGEMENT
+═══════════════════════════════════════════════════════════
+
+Severity Levels:
+  SEV-1 (Critical) : Full outage or data breach. Response: 15 min. On-call: All Leads.
+  SEV-2 (High)     : Major feature down (Payroll, Tax). Response: 30 min. On-call: Lead + 1.
+  SEV-3 (Medium)   : Minor feature degraded. Response: 2 hours. On-call: 1 engineer.
+  SEV-4 (Low)      : Minor UI or non-critical bug. Response: Next business day.
+
+On-Call Rotation:
+  - Weekly rotation among senior engineers
+  - PagerDuty for alerting
+  - Escalation: Engineer → Lead → Peter Pandey (CIO)
+
+Post-Incident:
+  - RCA (Root Cause Analysis) mandatory for SEV-1 & SEV-2
+  - RCA document due within 48 hours of resolution
+  - Action items tracked in JIRA
+
+Uptime SLAs:
+  Production Target: 99.9% uptime (< 8.7 hrs downtime/year)
+  FY2024 Actual:     99.94% uptime achieved ✅

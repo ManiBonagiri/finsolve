@@ -1,0 +1,99 @@
+FINSOLVE TECHNOLOGIES — MARKETING STRATEGY & BRAND GUIDELINES FY 2024-25
+=========================================================================
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. VISION & MISSION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Vision : Position FinSolve as India's #1 AI-powered FinTech platform for SMEs and enterprises.
+Mission: Empower every business in India with intelligent financial tools that save time, reduce costs, and drive growth.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2. TARGET AUDIENCE SEGMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Segment A — SMEs (Primary, 60% of Revenue Target)
+  - Business owners with 10–500 employees
+  - Annual turnover: INR 1 Crore – INR 100 Crore
+  - Pain points: Manual accounting, GST compliance, payroll delays
+  - Key message: "Run your business, let FinSolve handle the finances"
+
+Segment B — Enterprise (High Value, 30% of Revenue Target)
+  - Companies with 500+ employees
+  - Long sales cycle (3–6 months), high deal value (INR 5L+)
+  - Pain points: ERP integration, custom reporting, compliance
+  - Key message: "Enterprise-grade intelligence at the speed of AI"
+
+Segment C — Individual Professionals (Self-Serve, 10% of Revenue Target)
+  - Salaried professionals, freelancers, investors
+  - Monthly subscription model (INR 299–999/month)
+  - Pain points: Tax filing, investment tracking, budgeting
+  - Key message: "Your AI-powered personal finance advisor"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+3. CHANNEL STRATEGY & BUDGET ALLOCATION FY 2025
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Total Marketing Budget FY 2025: INR 45 Lakh
+
+  Digital Advertising (Google, Meta, LinkedIn): 40% — INR 18 Lakh
+  Content Marketing & SEO:                      18% — INR 8.1 Lakh
+  Events, Webinars & Sponsorships:              15% — INR 6.75 Lakh
+  Email & CRM Campaigns:                        12% — INR 5.4 Lakh
+  Referral & Partner Programs:                  10% — INR 4.5 Lakh
+  Brand & PR:                                    5% — INR 2.25 Lakh
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4. FY 2025 GOALS & KPIs
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Lead Generation:          22,000+ qualified leads (vs 18,000 in FY2024)
+  Conversion Rate:          10%+ lead-to-close (vs 9.2% in FY2024)
+  Revenue from Marketing:   INR 55 Crore attributed pipeline
+  NPS Score Target:         70+ (vs 62 in FY2024)
+  CSAT Score Target:        4.5+ (vs 4.3 in FY2024)
+  Brand Awareness Growth:   40% aided recall improvement
+  New Customers:            750+ (vs 654 in FY2024)
+  Churn Rate Target:        < 3.5% (vs 4.2% in FY2024)
+  Regional Expansion:       Launch in Pune, Ahmedabad, Chennai markets
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5. CAMPAIGN CALENDAR FY 2025
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  January   : New Year New Goals — Personal Finance Push
+  February  : Valentine's for Business — SME Love Campaign
+  March     : Tax Season Campaign (ITR + GST filing)
+  April     : FY2026 Planning for Enterprises
+  May       : FinSolve Summer — Product Feature Launch
+  June      : Mid-Year Business Health Check (B2B)
+  July      : Monsoon Savings Drive
+  August    : Independence Day — Make in India FinTech
+  September : FinSolve Growth Summit (Annual Event)
+  October   : Diwali Bonanza — Festive Offers
+  November  : Enterprise Q4 Push
+  December  : Year-End Mega Sale + New Year Prep
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+6. BRAND GUIDELINES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Brand Colors:
+    Primary Blue     : #0047AB (Trust, Intelligence)
+    Accent Green     : #00C853 (Growth, Success)
+    Neutral Dark     : #1A1A2E (Sophistication)
+    Light Background : #F5F7FA
+
+  Typography:
+    Headlines: Syne Bold
+    Body: Inter Regular
+    Numbers/Data: Space Mono
+
+  Brand Voice: Confident, Clear, Empowering, Human, Data-driven.
+  Tone: Professional but approachable. Never jargon-heavy.
+
+  Tagline: "Finance. Simplified. Amplified."
+
+  Logo usage:
+    - Always use on white or dark background.
+    - Never stretch or alter brand colors.
+    - Minimum clearance: 20px on all sides.

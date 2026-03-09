@@ -1,0 +1,226 @@
+FINSOLVE TECHNOLOGIES — EMPLOYEE FAQs
+Version 2.0 | Updated: January 2024 | Maintained by: HR Team
+
+═══════════════════════════════════════════════════════════
+SECTION 1: JOINING & ONBOARDING
+═══════════════════════════════════════════════════════════
+
+Q: What documents do I need to submit on my first day?
+A: You must submit the following:
+   - Aadhaar Card (original + 2 copies)
+   - PAN Card (original + 2 copies)
+   - Passport-size photographs (4 copies)
+   - Educational certificates (originals for verification + self-attested copies)
+   - Previous employer's relieving letter and experience certificate
+   - Last 3 months salary slips (from previous employer)
+   - Cancelled cheque / bank passbook copy (for salary account setup)
+   - Address proof (utility bill or rental agreement)
+
+Q: How long is the probation period?
+A: All new employees serve a 6-month probation period. During probation:
+   - Performance is monitored closely by your manager
+   - A mid-probation review is done at 3 months
+   - Confirmation is based on satisfactory performance
+   - Notice period during probation is 30 days (vs 60 days post-confirmation)
+
+Q: When will I receive my employee ID and system access?
+A: Your Employee ID is issued on Day 1 by HR. System access (email, JIRA, Slack,
+   HR portal) is set up by IT within 4 business hours of your joining.
+   If you face any access issues, contact it-support@finsolve.com or ext. 3001.
+
+Q: Is there a buddy program for new joiners?
+A: Yes! Every new joiner is assigned a Buddy — an experienced colleague from your
+   team — for the first 3 months. Your buddy helps you navigate processes, systems,
+   and the company culture. Ask HR if you haven't been assigned one.
+
+Q: What is the onboarding schedule for the first week?
+A: Week 1 onboarding typically covers:
+   - Day 1: HR induction, policy overview, ID card, system access
+   - Day 2: Department introduction, meet your team
+   - Day 3: Product/service deep dive with product team
+   - Day 4: Role-specific tools and processes training
+   - Day 5: Meet key stakeholders, set 30-60-90 day goals with manager
+
+═══════════════════════════════════════════════════════════
+SECTION 2: SALARY & PAYROLL
+═══════════════════════════════════════════════════════════
+
+Q: When is salary credited every month?
+A: Salaries are credited on the last working day of each month directly to your
+   registered bank account. If the last day is a holiday, it is credited on the
+   previous working day.
+
+Q: How do I access my payslip?
+A: Payslips are available on the HR portal (hr.finsolve.internal) under
+   "My Profile" → "Payslips" by the 1st of every month.
+   You can download PDF copies for any month since your joining date.
+
+Q: What does my salary structure include?
+A: Your salary structure includes:
+   - Basic Salary (40% of CTC)
+   - House Rent Allowance / HRA (40% of Basic)
+   - Transport Allowance (INR 3,000/month)
+   - Medical Allowance (INR 1,500/month)
+   - Special Allowance (balancing component)
+   Deductions include: PF (12% of Basic), Professional Tax, and TDS (if applicable).
+
+Q: How do I declare my tax-saving investments (Form 12BB)?
+A: Submit your investment declarations via the HR portal under "Tax Declarations"
+   by January 15th each year. You can declare HRA, LTA, 80C, 80D investments etc.
+   Final proofs must be submitted by February 28th.
+
+Q: When will I receive my Form 16?
+A: Form 16 (TDS certificate) is issued by May 31st every year for the previous
+   financial year. Download it from HR portal → "Tax Documents".
+
+Q: How do I update my bank account for salary?
+A: Submit a written request to hr@finsolve.com with your new cancelled cheque and
+   bank account details. Changes take effect from the next payroll cycle.
+
+═══════════════════════════════════════════════════════════
+SECTION 3: LEAVES & ATTENDANCE
+═══════════════════════════════════════════════════════════
+
+Q: How many leaves do I get per year?
+A: Annual leave entitlement (confirmed employees):
+   - Annual/Earned Leave      : 18 days
+   - Sick Leave               : 12 days
+   - Casual Leave             : 6 days
+   - Public Holidays          : 12 days
+   - Maternity Leave          : 26 weeks (first 2 children)
+   - Paternity Leave          : 5 days
+   Total: 48 days including public holidays
+
+Q: How do I apply for leave?
+A: Apply via the HR portal → "Leave Management" → "Apply Leave" at least 3 days
+   in advance. Your manager will approve/reject within 24 hours.
+   For sick leave, notify your manager via call/WhatsApp before 10 AM on the day.
+
+Q: Can I carry forward unused leaves?
+A: Annual/Earned Leave: Up to 10 days can be carried forward to the next year.
+   Sick Leave and Casual Leave: Cannot be carried forward or encashed.
+   Excess earned leave (beyond 10 days): Can be encashed at year end.
+
+Q: What is the WFH policy?
+A: Confirmed employees in eligible roles can work from home up to 2 days per week
+   with manager approval. Core hours (11 AM – 4 PM) must be maintained even on
+   WFH days. WFH is not applicable during probation period.
+
+Q: What happens if I am late to work?
+A: Arriving after 9:15 AM is counted as a late arrival. 3 late arrivals in a
+   calendar month result in a 0.5 day leave deduction. Habitual lateness (> 5
+   times a month) will be flagged for a disciplinary discussion with HR.
+
+═══════════════════════════════════════════════════════════
+SECTION 4: PERFORMANCE & GROWTH
+═══════════════════════════════════════════════════════════
+
+Q: When is the annual performance review?
+A: Performance reviews are conducted annually on March 31st. A mid-year check-in
+   is also held on September 30th to discuss progress against goals.
+
+Q: How is my performance rating determined?
+A: Ratings are on a 1.0 to 5.0 scale assessed across multiple dimensions:
+   Technical Skills, Communication, Teamwork, Leadership, and Productivity.
+   Your manager provides ratings, which are reviewed by HR and department heads.
+
+Q: When does the increment take effect?
+A: Salary increments based on your annual performance review take effect from
+   April 1st every year. You will receive a revised offer letter from HR.
+
+Q: How do I apply for an internal job posting?
+A: Internal job openings are posted on the HR portal and #jobs Slack channel.
+   You must have completed at least 12 months in your current role to be eligible.
+   Inform your current manager before applying (policy requirement).
+
+Q: Does FinSolve support professional certifications?
+A: Yes! FinSolve reimburses job-relevant certifications up to INR 35,000 per year.
+   Submit your request via the HR portal → "Learning & Development" → "Certification Request"
+   with manager approval before registering.
+
+═══════════════════════════════════════════════════════════
+SECTION 5: BENEFITS & PERKS
+═══════════════════════════════════════════════════════════
+
+Q: What health insurance benefits do I get?
+A: All confirmed employees receive:
+   - Group Health Insurance: INR 3 Lakh cover (self + spouse + 2 children)
+   - Top-up option available: Up to INR 10 Lakh (premium borne by employee)
+   - Accidental Insurance: INR 5 Lakh (company-paid)
+   - Dental & vision: Not included in basic plan (top-up available)
+   Insurance kicks in from Day 1 of joining.
+
+Q: Is there a provident fund (PF) benefit?
+A: Yes. Both employee and employer contribute 12% of Basic Salary to EPF.
+   Your PF account is with EPFO and accessible via the EPFO portal using your UAN.
+   HR will share your UAN within 30 days of joining.
+
+Q: What are the food & transport facilities at office?
+A: - Cafeteria: Subsidised lunch available (INR 50/meal, company subsidises INR 70)
+   - Snacks & beverages: Complimentary (8 AM – 8 PM)
+   - Cab facility: Available for employees working beyond 9 PM (book via HR portal)
+   - Parking: Free parking for 2-wheelers. Car parking on first-come-first-served basis.
+
+Q: Does FinSolve have a referral program?
+A: Yes! Refer a candidate who gets hired and stays for 6 months → earn INR 15,000
+   (junior roles) or INR 25,000 (senior roles). Submit referrals via HR portal →
+   "Refer a Friend". Referral bonus paid after the 6-month mark.
+
+Q: Is there a team outing / recreation budget?
+A: Each team gets INR 2,000 per person per quarter for team activities (lunches,
+   outings, team-building events). Coordinate with your manager and HR for approval.
+
+═══════════════════════════════════════════════════════════
+SECTION 6: IT & TOOLS
+═══════════════════════════════════════════════════════════
+
+Q: What tools does FinSolve use?
+A: Core tools used across the company:
+   - Communication  : Slack, Google Meet, Gmail
+   - Project Mgmt   : JIRA, Confluence
+   - HR & Payroll   : HR Portal (hr.finsolve.internal)
+   - Code           : GitHub, VS Code, PyCharm
+   - Design         : Figma
+   - CRM            : Salesforce
+   - Cloud          : AWS Console (Engineering only)
+   - Analytics      : Google Analytics, Grafana (Engineering)
+
+Q: How do I raise an IT support request?
+A: Raise a ticket via the IT helpdesk portal (it.finsolve.internal) or email
+   it-support@finsolve.com or call ext. 3001. SLA: 4 hours for critical issues,
+   1 business day for standard requests.
+
+Q: What is the laptop replacement policy?
+A: Laptops are replaced every 3 years. If your device is damaged, raise a request
+   with IT Support. Accidental damage is covered once every 2 years.
+   Personal use of company devices is discouraged and monitored.
+
+Q: Can I use personal devices for work?
+A: Yes, under BYOD (Bring Your Own Device) policy with MDM (Mobile Device
+   Management) enrollment. Contact IT to enroll your device. Company data on
+   personal devices is remotely wipeable upon exit.
+
+═══════════════════════════════════════════════════════════
+SECTION 7: EXIT & RESIGNATION
+═══════════════════════════════════════════════════════════
+
+Q: What is the notice period?
+A: - During probation      : 30 days
+   - Post-confirmation     : 60 days
+   - Senior/Lead roles     : 90 days
+   Notice period can be bought out with manager and HR approval.
+
+Q: How do I resign formally?
+A: Submit your resignation letter via email to your manager + hr@finsolve.com.
+   HR will schedule an exit interview and begin the offboarding checklist.
+
+Q: What is included in the Full & Final settlement?
+A: F&F includes: pending salary, earned leave encashment, gratuity (if eligible),
+   PF settlement, and expense reimbursements. F&F is processed within 45 days of
+   your last working day. Form 16 for the partial year is issued separately.
+
+Q: Who do I contact for general HR queries?
+A: Email    : hr@finsolve.com
+   Phone    : ext. 2100 (HR Helpdesk — Mon to Fri, 9 AM to 6 PM)
+   HR Manager : Divya Rao (divya.rao@finsolve.com)
+   HR Portal  : hr.finsolve.internal

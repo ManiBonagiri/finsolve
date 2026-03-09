@@ -1,0 +1,21 @@
+ExpenseID,Month,Campaign_Name,Channel,Category,Vendor,Amount_INR,Invoice_No,Approved_By,Payment_Status,Notes
+MKT-EXP-001,Jan-2024,Q1 Brand Awareness,Google Ads,Digital Advertising,Google India Pvt Ltd,195000,GINV-2401-8821,Tony Sharma,Paid,Q1 search + display ads
+MKT-EXP-002,Jan-2024,FinSolve App Launch,Instagram,Social Media,Meta Platforms Inc,148000,META-2401-3345,Tony Sharma,Paid,Reels + story ads
+MKT-EXP-003,Jan-2024,Content Creation,,Content,FreelanceHub,45000,FH-2401-112,Tony Sharma,Paid,Blog posts + social copy
+MKT-EXP-004,Feb-2024,SME Loan Campaign,LinkedIn,B2B Advertising,LinkedIn India,172000,LINK-2402-7789,Tony Sharma,Paid,InMail + sponsored posts
+MKT-EXP-005,Feb-2024,Product Launch Event,,Events,EventPro Solutions,120000,EP-2402-556,Tony Sharma,Paid,Venue + AV + catering
+MKT-EXP-006,Feb-2024,PR & Media,,Public Relations,BrandVoice PR Agency,85000,BV-2402-230,Tony Sharma,Paid,Press release + media outreach
+MKT-EXP-007,Mar-2024,Tax Season Push,Facebook,Social Media,Meta Platforms Inc,119000,META-2403-4421,Tony Sharma,Paid,Lead gen ads
+MKT-EXP-008,Mar-2024,SEO & Website,,Digital,WebRank Solutions,35000,WR-2403-089,Tony Sharma,Paid,Monthly SEO retainer
+MKT-EXP-009,Apr-2024,Enterprise Outreach,Email,Email Marketing,Mailchimp,47000,MC-2404-1122,Tony Sharma,Paid,Email automation + design
+MKT-EXP-010,Apr-2024,Webinar Series,,Events,Zoom Webinars,18000,ZM-2404-3398,Tony Sharma,Paid,Platform + promotion
+MKT-EXP-011,May-2024,Q2 Product Feature,YouTube,Video Advertising,Google India Pvt Ltd,210000,GINV-2405-9934,Tony Sharma,Paid,YouTube pre-roll + bumper ads
+MKT-EXP-012,Jun-2024,Referral Program,,Performance,ReferralHero,98000,RH-2406-445,Tony Sharma,Paid,Platform fee + rewards
+MKT-EXP-013,Jul-2024,Industry Conference,,Events,FinTech Summit India,75000,FSI-2407-221,Tony Sharma,Paid,Sponsorship + booth
+MKT-EXP-014,Aug-2024,Case Study Videos,,Content,PixelStudio,62000,PS-2408-778,Tony Sharma,Paid,3 customer case study videos
+MKT-EXP-015,Sep-2024,Growth Campaign,Multi-channel,Digital Advertising,Multiple,185000,MULTI-2409,Tony Sharma,Paid,Google + Meta combined
+MKT-EXP-016,Oct-2024,Festive Offers,Google Ads,Digital Advertising,Google India Pvt Ltd,295000,GINV-2410-1156,Tony Sharma,Paid,Diwali campaign
+MKT-EXP-017,Nov-2024,Partner Marketing,,Partnerships,PartnerStack,55000,PRTK-2411-334,Tony Sharma,Paid,Channel partner program
+MKT-EXP-018,Dec-2024,Year End Push,Multi-channel,Digital Advertising,Multiple,242000,MULTI-2412,Tony Sharma,Paid,Year-end campaign
+MKT-EXP-019,Dec-2024,Annual Brand Shoot,,Content,CreativeEdge Studios,90000,CE-2412-667,Tony Sharma,Pending,Brand photography + video
+MKT-EXP-020,Dec-2024,Awards & Recognition,,PR,FinTech Awards India,40000,FAI-2412-089,Tony Sharma,Paid,Award nomination + ceremony

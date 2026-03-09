@@ -1,0 +1,25 @@
+EmployeeID,Full_Name,Gender,Date_of_Birth,Age,Email,Phone,Department,Designation,Employment_Type,Date_of_Joining,Experience_Years,Manager,Location,Status,Emergency_Contact,Blood_Group
+E101,Ravi Kumar,Male,1990-05-14,34,ravi.kumar@finsolve.com,9876543201,Engineering,Senior Software Engineer,Full-Time,2021-03-01,6,Peter Pandey,Bangalore HQ,Active,9876543200,O+
+E102,Karan Mehta,Male,1992-08-22,32,karan.mehta@finsolve.com,9876543202,Finance,Finance Analyst,Full-Time,2022-01-10,4,CFO,Bangalore HQ,Active,9876543203,A+
+E103,Amit Patel,Male,1988-11-30,36,amit.patel@finsolve.com,9876543204,Finance,Senior Finance Manager,Full-Time,2020-06-15,9,CFO,Bangalore HQ,Active,9876543205,B+
+E104,Sneha Patel,Female,1995-03-18,29,sneha.patel@finsolve.com,9876543206,Finance,Finance Executive,Full-Time,2023-02-01,3,Amit Patel,Bangalore HQ,Active,9876543207,AB+
+E105,Meera Iyer,Female,1991-07-25,33,meera.iyer@finsolve.com,9876543208,Finance,Finance Analyst,Full-Time,2021-09-01,5,Amit Patel,Bangalore HQ,Active,9876543209,O-
+E201,Sanjay Gupta,Male,1987-04-12,37,sanjay.gupta@finsolve.com,9876543210,Marketing,Marketing Manager,Full-Time,2020-01-15,10,Tony Sharma,Bangalore HQ,Active,9876543211,A+
+E202,Priya Sharma,Female,1993-09-08,31,priya.sharma@finsolve.com,9876543212,Marketing,Digital Marketing Lead,Full-Time,2021-07-01,5,Sanjay Gupta,Bangalore HQ,Active,9876543213,B-
+E203,Neha Joshi,Female,1996-12-20,28,neha.joshi@finsolve.com,9876543214,Marketing,Marketing Executive,Full-Time,2023-03-01,2,Sanjay Gupta,Bangalore HQ,Active,9876543215,O+
+E204,Rahul Verma,Male,1994-06-15,30,rahul.verma@finsolve.com,9876543216,Marketing,Content Strategist,Full-Time,2022-05-10,4,Sanjay Gupta,Bangalore HQ,Active,9876543217,A-
+E205,Ananya Singh,Female,1997-02-28,27,ananya.singh@finsolve.com,9876543218,Marketing,Social Media Executive,Full-Time,2023-08-01,2,Priya Sharma,Bangalore HQ,Active,9876543219,AB-
+E301,Divya Rao,Female,1989-10-05,35,divya.rao@finsolve.com,9876543220,HR,HR Manager,Full-Time,2019-11-01,8,Peter Pandey,Bangalore HQ,Active,9876543221,B+
+E302,Meera Iyer,Female,1993-01-17,31,meera.hr@finsolve.com,9876543222,HR,HR Business Partner,Full-Time,2021-04-01,5,Divya Rao,Bangalore HQ,Active,9876543223,O+
+E303,Nisha Jain,Female,1995-08-30,29,nisha.jain@finsolve.com,9876543224,HR,Talent Acquisition Lead,Full-Time,2022-02-14,4,Divya Rao,Bangalore HQ,Active,9876543225,A+
+E304,Vikram Sharma,Male,1991-04-22,33,vikram.sharma@finsolve.com,9876543226,HR,HR Executive,Full-Time,2022-09-01,4,Divya Rao,Bangalore HQ,Active,9876543227,B+
+E305,Lakshmi Nair,Female,1998-06-10,26,lakshmi.nair@finsolve.com,9876543228,HR,HR Intern,Intern,2024-01-15,1,Divya Rao,Bangalore HQ,Active,9876543229,O-
+E401,Suresh Nair,Male,1986-03-28,38,suresh.nair@finsolve.com,9876543230,Sales,Sales Director,Full-Time,2019-06-01,12,Tony Sharma,Bangalore HQ,Active,9876543231,A+
+E402,Arjun Kapoor,Male,1992-11-14,32,arjun.kapoor@finsolve.com,9876543232,Sales,Senior Sales Manager,Full-Time,2021-01-10,7,Suresh Nair,Bangalore HQ,Active,9876543233,B+
+E403,Kavya Reddy,Female,1995-07-19,29,kavya.reddy@finsolve.com,9876543234,Sales,Sales Executive,Full-Time,2022-08-01,3,Suresh Nair,Bangalore HQ,Active,9876543235,AB+
+E404,Rohan Das,Male,1997-09-05,27,rohan.das@finsolve.com,9876543236,Sales,Sales Executive,Full-Time,2023-04-01,2,Arjun Kapoor,Bangalore HQ,Active,9876543237,O+
+E501,Rohit Singh,Male,1990-12-01,34,rohit.singh@finsolve.com,9876543238,Engineering,Lead Engineer,Full-Time,2020-08-01,7,Peter Pandey,Bangalore HQ,Active,9876543239,A-
+E502,Pooja Menon,Female,1994-04-16,30,pooja.menon@finsolve.com,9876543240,Engineering,Software Engineer,Full-Time,2022-03-15,4,Rohit Singh,Bangalore HQ,Active,9876543241,B+
+E503,Deepak Rao,Male,1993-08-23,31,deepak.rao@finsolve.com,9876543242,Engineering,DevOps Engineer,Full-Time,2021-11-01,6,Rohit Singh,Bangalore HQ,Active,9876543243,O+
+E504,Anita Desai,Female,1996-05-11,28,anita.desai@finsolve.com,9876543244,Engineering,Junior Software Engineer,Full-Time,2023-06-01,2,Ravi Kumar,Bangalore HQ,Active,9876543245,AB-
+E505,Peter Pandey,Male,1982-01-15,42,peter.pandey@finsolve.com,9876543246,Engineering,Chief Innovation Officer,Full-Time,2018-04-01,15,Tony Sharma,Bangalore HQ,Active,9876543247,O+
